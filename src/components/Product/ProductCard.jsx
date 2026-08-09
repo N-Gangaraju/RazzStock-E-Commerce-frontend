@@ -100,7 +100,6 @@ function ProductCard({ product }) {
 
     const handleWishlist = async (event) => {
 
-          console.log("WISHLIST CLICKED");
 
         event.stopPropagation();
 
