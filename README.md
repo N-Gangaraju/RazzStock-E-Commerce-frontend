@@ -102,3 +102,69 @@ Open the local URL displayed in your terminal.
 
 ---
 ⭐ If you find this project interesting, feel free to explore the repositories!
+
+## 📸 Application Screenshots
+
+### 🔐 Authentication
+
+| Login | Registration |
+|---|---|
+| ![Login](Screenshots/login.png.png) | ![Registration](Screenshots/register.png.png) |
+
+![OTP Verification](Screenshots/OTP.png.png)
+
+### 🛍️ Customer Interface
+
+**Home Page**
+
+![Homepage](Screenshots/Homepage.png.png)
+
+**Product Details**
+
+![Product Details](Screenshots/productDetails.png.png)
+
+**Shopping Cart**
+
+![Cart](Screenshots/cart.png.png)
+
+**Wishlist**
+
+![Wishlist](Screenshots/wishlist.png.png)
+
+**My Orders**
+
+![My Orders](Screenshots/myorders.png.png)
+
+### ⚙️ Admin Dashboard
+
+![Admin Dashboard](Screenshots/AdminDashboard.png.png)
+
+### 📦 Admin Management
+
+**Product Management**
+
+![Product Management](Screenshots/productManage.png.png)
+
+**Product Dashboard**
+
+![Product Dashboard](Screenshots/productdashboard.png.png)
+
+**Category Management**
+
+![Category Management](Screenshots/catogeryManage.png.png)
+
+**Supplier Management**
+
+![Supplier Management](Screenshots/supplierManage.png.png)
+
+**Customer Management**
+
+![Customer Management](Screenshots/customerManage.png.png)
+
+**Order Management**
+
+![Order Management](Screenshots/orderManage.png.png)
+
+**Review Management**
+
+![Review Management](Screenshots/reviewManage.png.png)
