@@ -1,16 +1,104 @@
-# React + Vite
+# 🛒 RazzStock – E-Commerce Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The frontend of **RazzStock**, a full-stack e-commerce application built using React. It provides an interactive interface for customers to explore products and for administrators to manage e-commerce operations.
 
-Currently, two official plugins are available:
+## 🚀 Technology Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| Technology | Purpose |
+|---|---|
+| React | Frontend Library |
+| JavaScript | Programming Language |
+| HTML5 | Page Structure |
+| CSS3 | Styling |
+| React Bootstrap | UI Components |
+| Axios | HTTP Requests |
+| React Router | Navigation |
 
-## React Compiler
+## ✨ Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 👤 User Interface
+- Responsive and interactive user interface.
+- Customer and administrator experiences.
+- Easy navigation between application pages.
 
-## Expanding the ESLint configuration
+### 🔐 Authentication
+- User registration and login.
+- JWT-based authentication integration.
+- Role-based access for Admin and Customer.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🛍️ Product Management
+- Browse available products.
+- View product details.
+- Search and navigate through products.
+
+### ⭐ Product Reviews
+- Submit product reviews and ratings.
+- View customer reviews.
+
+### 📊 Admin Dashboard
+- Dashboard for administrative operations.
+- Manage products, categories, and suppliers.
+- Manage customer reviews.
+
+## 🔗 Backend Integration
+
+The frontend communicates with the Spring Boot backend through REST APIs using Axios.
+
+**Backend Repository:**  
+https://github.com/N-Gangaraju/RazzStock-E-Commerce-backend
+
+## 🏗️ Application Architecture
+
+```text
+React Frontend
+      |
+      | Axios / HTTP Requests
+      v
+Spring Boot REST APIs
+      |
+      v
+MySQL Database
+```
+
+## ⚙️ Run Locally
+
+### Prerequisites
+- Node.js
+- npm
+- Git
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/N-Gangaraju/RazzStock-E-Commerce-frontend.git
+```
+
+### 2. Navigate to the project
+
+```bash
+cd RazzStock-E-Commerce-frontend
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the application
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## 👨‍💻 Developer
+
+**Gangaraju Nagam**
+
+- GitHub: https://github.com/N-Gangaraju
+- LinkedIn: https://www.linkedin.com/in/gangaraju-nagam-507b05331/
+
+---
+⭐ If you find this project interesting, feel free to explore the repositories!
