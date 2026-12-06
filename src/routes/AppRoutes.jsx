@@ -24,6 +24,7 @@ import SupplierManagement from "../pages/admin/SupplierManagement";
 import OrderManagement from "../pages/admin/OrderManagement";
 import CustomerManagement from "../pages/admin/CustomerManagement";
 import Reviews from "../pages/admin/Reviews";
+import AIChatbot from "../components/AIChatbot";
 
 function AppRoutes() {
   return (
@@ -54,6 +55,8 @@ function AppRoutes() {
         <Route path="/admin/orders"element={<ProtectedRoute><OrderManagement /></ProtectedRoute>}/>
         <Route path="/admin/customers" element={<ProtectedRoute><CustomerManagement /></ProtectedRoute>}/>
         <Route path="/admin/reviews" element={<ProtectedRoute><Reviews /></ProtectedRoute>}/>
+        <Route path="/ai-chatbot" element={<AIChatbot />} />
+        
       </Routes>
       <Footer/>
       

@@ -7,6 +7,7 @@ import { getAllCategories } from "../services/categoryService";
 import CategoryCard from "../components/customer/CategoryCard";
 import CustomNavbar from "../components/layout/Navbar";
 import Footer from "../components/layout/Footer";
+import AIChatbot from "../components/AIChatbot";
 
 function Home() {
   const [categories, setCategories] = useState([]);
@@ -152,7 +153,10 @@ const loadCategories = async () => {
 
 </section>
 
+{/* RazzStock AI Shopping Assistant */}
+    <AIChatbot />
 
+    
 </>
 
 
